@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_due_interest",
+  "source_file": "Data Analysis.sas",
+  "source_blob_sha": "19c2c3e03ad2f9c393a41ff7ad84ea8744ce9e20",
+  "source_commit": "2d4cf8c95affd1340960e1b7cd0e6ecb2a85e4a4",
+  "notes": "Adapted from steps (11) Interest of 2.9% on due amounts and (12) Surplus = Repay > Spend: PROC SORT followed by a three-way DATA step MERGE with BY Customer, then conditional IF/DO logic computing interest on shortfalls and a 2% bonus on surpluses. Original imports the three xlsx files from a hardcoded SAS Studio Cloud path; here Customer/Spend/Repayment are supplied inline via DATALINES with the same shapes and sort order preserved exactly as the original script's PROC SORT + MERGE ... BY Customer structure."
+}

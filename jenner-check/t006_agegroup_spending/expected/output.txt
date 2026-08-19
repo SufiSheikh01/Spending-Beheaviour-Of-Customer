@@ -1,0 +1,7 @@
+                                                Total spend by age group
+
+AgeGroup  TotalSpend
+46-60            700
+31-45            380
+18-30            210
+

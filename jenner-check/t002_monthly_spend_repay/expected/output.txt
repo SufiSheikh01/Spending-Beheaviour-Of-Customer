@@ -1,0 +1,24 @@
+                                               Monthly Spend by Customer
+
+Customer  Month  Spend
+C001      Feb      150
+C001      Jan      420
+C002      Feb       90
+C002      Jan       80
+C003      Feb      590
+C003      Jan      200
+C004      Feb       75
+C004      Jan       60
+
+                                             Monthly Repayment by Customer
+
+Customer  Month  Repayment
+C001      Feb          100
+C001      Jan          400
+C002      Feb           90
+C002      Jan           90
+C003      Feb          400
+C003      Jan          250
+C004      Feb           70
+C004      Jan           70
+

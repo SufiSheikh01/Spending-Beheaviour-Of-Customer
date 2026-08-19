@@ -1,0 +1,25 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Repayment
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote Repayment (12 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table MonthlyRepayment created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table CustomerRepay created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table Top10Customers created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=Top10Customers
+
+NOTE: PROC PRINT completed: 6 observations printed, 2 variables

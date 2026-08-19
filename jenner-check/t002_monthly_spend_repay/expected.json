@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T12:55:00Z",
+  "_captured_run_id": "r_22b52a73bdf54ec08e7ad477a155f071",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table MonthlySpend created.",
+    "NOTE: Table MonthlyRepayment created.",
+    "NOTE: PROC PRINT completed: 8 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,19 @@
+                                         Customer table after under-18 cleanup
+
+Customer  Age   Segment  Limit
+C001       24  Silver     5000
+C002       18  Silver     3000
+C003       45  Gold      15000
+C004       52  Platinum  25000
+C005       18  Silver     2500
+C006       33  Gold      12000
+C007       61  Platinum  30000
+C008       29  Silver     4000
+C009       40  Gold      11000
+C010       22  Silver     3500
+
+                                               Average age (pre-cleanup)
+
+AvgAge
+  33.9
+

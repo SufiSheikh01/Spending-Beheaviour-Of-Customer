@@ -1,0 +1,24 @@
+                                      Due amount and interest (2.9% of shortfall)
+
+Customer  DueAmount  Interest
+C001           -200       5.8
+C001            280         0
+C002              0         0
+C002           -110      3.19
+C003            180         0
+C003            -30      0.87
+C004            -20      0.58
+C004            -20      0.58
+
+                                     Surplus amount (2% bonus on positive surplus)
+
+Customer  Surplus  SurplusAmount
+C001         -200              0
+C001          280          285.6
+C002            0              0
+C002         -110              0
+C003          180          183.6
+C003          -30              0
+C004          -20              0
+C004          -20              0
+

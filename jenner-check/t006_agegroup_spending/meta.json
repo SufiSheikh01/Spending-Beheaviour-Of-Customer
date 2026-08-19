@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_agegroup_spending",
+  "source_file": "Data Analysis.sas",
+  "source_blob_sha": "19c2c3e03ad2f9c393a41ff7ad84ea8744ce9e20",
+  "source_commit": "2d4cf8c95affd1340960e1b7cd0e6ecb2a85e4a4",
+  "notes": "Adapted from step (7) Age group with the highest spending: a CASE/WHEN age-bucketing expression joined against Spend and aggregated by the computed AgeGroup, ordered descending. Original imports Customer Aquisition.xlsx/Spend.xlsx from a hardcoded SAS Studio Cloud path (substituted with inline DATALINES) and groups by the bare alias 'AgeGroup'; adapted to 'group by calculated AgeGroup' per documented PROC SQL usage for grouping on a computed column. Bucket labels ('46-60' for ages 51-70, etc.) are preserved exactly as the original author wrote them."
+}

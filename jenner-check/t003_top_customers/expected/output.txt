@@ -1,0 +1,10 @@
+                                  Highest paying customers (ranked by total repayment)
+
+Customer  TotalRepayment
+C005                1000
+C003                 650
+C001                 500
+C006                 500
+C002                 180
+C004                 140
+
