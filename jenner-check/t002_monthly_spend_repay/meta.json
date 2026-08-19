@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_monthly_spend_repay",
+  "source_file": "Data Analysis.sas",
+  "source_blob_sha": "19c2c3e03ad2f9c393a41ff7ad84ea8744ce9e20",
+  "source_commit": "2d4cf8c95affd1340960e1b7cd0e6ecb2a85e4a4",
+  "notes": "Adapted from steps (3) Monthly Spend and (4) Monthly Repayment: two PROC SQL GROUP BY aggregations. Original imports Spend.xlsx/Repayment.xlsx from a hardcoded SAS Studio Cloud path; here both are supplied inline via DATALINES (Customer, Month, Type, Amount / Customer, Month, Amount). Step (3)'s original SELECT list ('Customer, Month, Amount as Spend') omits an aggregate despite GROUP BY; adapted to sum(Amount) as Spend to match the evident intent and mirror step (4)'s already-correct sum(Amount) as Repayment."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_avgage_cleanup",
+  "source_file": "Data Analysis.sas",
+  "source_blob_sha": "19c2c3e03ad2f9c393a41ff7ad84ea8744ce9e20",
+  "source_commit": "2d4cf8c95affd1340960e1b7cd0e6ecb2a85e4a4",
+  "notes": "Adapted from step (1) 'Calculate Average Age & Replace under 18': PROC MEANS computes AvgAge, then a DATA step floors Age at 18. Original imports Customer Aquisition.xlsx from a hardcoded SAS Studio Cloud path; here Customer is supplied inline via DATALINES with the same columns (Customer, Age, Segment, Limit), including two rows under 18 to exercise the cleanup branch."
+}

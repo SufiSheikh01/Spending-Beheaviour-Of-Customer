@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_segment_profit",
+  "source_file": "Data Analysis.sas",
+  "source_blob_sha": "19c2c3e03ad2f9c393a41ff7ad84ea8744ce9e20",
+  "source_commit": "2d4cf8c95affd1340960e1b7cd0e6ecb2a85e4a4",
+  "notes": "Adapted from step (8) Most profitable segment: a two-way inner join of Customer/Spend/Repayment aggregated by Segment with a HAVING filter on the computed Profit expression, ordered descending. Original imports the three xlsx files from a hardcoded SAS Studio Cloud path (substituted with inline DATALINES). Original's 'having Profit > 0' references the SELECT-list alias directly; adapted to 'having calculated Profit > 0' per documented PROC SQL usage for filtering on a computed summary column."
+}

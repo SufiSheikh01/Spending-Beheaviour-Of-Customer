@@ -1,0 +1,7 @@
+                                           Most profitable customer segments
+
+ Segment  Profit
+Silver       250
+Platinum      80
+Gold          20
+
